@@ -2,7 +2,7 @@
 Лектор: Константин Вячеславович Воронцов [Видео](https://www.youtube.com/playlist?list=PLJOzdkh8T5kp99tGTEFjH_b9zqEQiiBtC)  
 
 
-**Курс по Python от Computer Science Center**
-[Сергей Лебедев - 2015](https://www.youtube.com/playlist?list=PLlb7e2G7aSpTTNp7HBYzCBByaE1h54ruW )
-[Алексей Кладов - 2018](https://www.youtube.com/playlist?list=PLlb7e2G7aSpQhNphPSpcO4daaRPeVstku )
+**Курс по Python от Computer Science Center**  
+[Сергей Лебедев - 2015](https://www.youtube.com/playlist?list=PLlb7e2G7aSpTTNp7HBYzCBByaE1h54ruW )  
+[Алексей Кладов - 2018](https://www.youtube.com/playlist?list=PLlb7e2G7aSpQhNphPSpcO4daaRPeVstku )  
 
