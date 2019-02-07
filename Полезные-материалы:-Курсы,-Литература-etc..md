@@ -1,6 +1,5 @@
-![](https://pp.userapi.com/uz-1oAVg1IdHgNzJfCEYZOXIZRKQLwklq7x1ww/g1kmzF0IEaE.jpg?ava=1 )
-**Курс "Машинное обучение" в Школе анализа данных.** 
-Лектор: Константин Вячеславович Воронцов [Видео](https://www.youtube.com/playlist?list=PLJOzdkh8T5kp99tGTEFjH_b9zqEQiiBtC)
+**Курс "Машинное обучение" в Школе анализа данных.**  
+Лектор: Константин Вячеславович Воронцов [Видео](https://www.youtube.com/playlist?  list=PLJOzdkh8T5kp99tGTEFjH_b9zqEQiiBtC)  
 
 
 **Курс по Python от Computer Science Center**
