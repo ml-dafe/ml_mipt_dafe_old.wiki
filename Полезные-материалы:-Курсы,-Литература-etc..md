@@ -11,7 +11,17 @@
 
 **Курс "Машинное обучение" в Школе анализа данных.**  
 Лектор: Константин Вячеславович Воронцов [Видео](https://www.youtube.com/playlist?list=PLJOzdkh8T5kp99tGTEFjH_b9zqEQiiBtC)  
+  
+**Stanford CS231n: Convolutional Neural Networks for Visual Recognition**  
+[CS231n](http://cs231n.stanford.edu)  
+  
+**Stanford CS224n: Natural Language Processing with Deep Learning**  
+[Страница](https://web.stanford.edu/class/cs224n/)
+[Видеолекции](https://www.youtube.com/playlist?list=PLgtM85Maly3n2Fp1gJVvqb0bTC39CPn1N)
 
+**Stanford CS224d: Deep Learning for Natural Language Processing**  
+[Страница](http://cs224d.stanford.edu/syllabus.html)
+[Видеолекции](https://www.youtube.com/playlist?list=PLCJlDcMjVoEdtem5GaohTC1o9HTTFtK7_)  
 
 **Курс по Python от Computer Science Center**  
 [Сергей Лебедев - 2015](https://www.youtube.com/playlist?list=PLlb7e2G7aSpTTNp7HBYzCBByaE1h54ruW )  
