@@ -13,7 +13,8 @@
 Лектор: Константин Вячеславович Воронцов [Видео](https://www.youtube.com/playlist?list=PLJOzdkh8T5kp99tGTEFjH_b9zqEQiiBtC)  
   
 **Stanford CS231n: Convolutional Neural Networks for Visual Recognition**  
-[CS231n](http://cs231n.stanford.edu)  
+[Страница](http://cs231n.stanford.edu)
+[Видеолекции](https://www.youtube.com/playlist?list=PL3FW7Lu3i5JvHM8ljYj-zLfQRF3EO8sYv)
   
 **Stanford CS224n: Natural Language Processing with Deep Learning**  
 [Страница](https://web.stanford.edu/class/cs224n/)
