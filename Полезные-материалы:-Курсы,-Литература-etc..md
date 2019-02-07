@@ -1,10 +1,10 @@
-** Machine learning course at MIPT**  
+**Machine learning course at MIPT**  
 [Репозиторий](https://github.com/ml-mipt)  
 
-** Открытый курс по машинному обучению**  
+**Открытый курс по машинному обучению**  
 [mlcourse.ai](https://mlcourse.ai) by [Юрий Кашницкий](https://github.com/Yorko)  
 
-** Deep Learning на пальцах**
+**Deep Learning на пальцах**
 [dlcourse.ai](https://dlcourse.ai) 
 [Видеолекции](https://www.youtube.com/playlist?list=PL5FkQ0AF9O_pTeRf6UjyfnsRbMyema6I3)
 [хабр](https://habr.com/ru/post/414165/)
