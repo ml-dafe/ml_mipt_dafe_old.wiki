@@ -1,3 +1,4 @@
+# Машинное обучение
 **Machine learning course at MIPT**  
 [Репозиторий](https://github.com/ml-mipt)  
 
@@ -24,6 +25,14 @@
 [Страница](http://cs224d.stanford.edu/syllabus.html)
 [Видеолекции](https://www.youtube.com/playlist?list=PLCJlDcMjVoEdtem5GaohTC1o9HTTFtK7_)  
 
-**Курс по Python от Computer Science Center**  
+
+# Python 
+**Курс Юрия Кашницкого в ВШЭ** 
+[Курс языка Python и базовых алгоритмов и структур данных](https://github.com/yorko/python_intro)
+
+**Курсы по Python от Computer Science Center**  
 [Сергей Лебедев - 2015](https://www.youtube.com/playlist?list=PLlb7e2G7aSpTTNp7HBYzCBByaE1h54ruW )  
 [Алексей Кладов - 2018](https://www.youtube.com/playlist?list=PLlb7e2G7aSpQhNphPSpcO4daaRPeVstku )  
+
+**Прикладной Python от mail.ru**
+[Видеолекции](https://www.youtube.com/playlist?list=PLrCZzMib1e9qM62lMXC90SiFy7-1-kAPJ)
