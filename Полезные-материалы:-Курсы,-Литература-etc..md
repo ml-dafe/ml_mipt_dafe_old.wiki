@@ -1,4 +1,5 @@
 # Машинное обучение
+## Курсы
 **Machine learning course at MIPT**  
 [Репозиторий](https://github.com/ml-mipt)  
 
@@ -25,7 +26,10 @@
 [Страница](http://cs224d.stanford.edu/syllabus.html)
 [Видеолекции](https://www.youtube.com/playlist?list=PLCJlDcMjVoEdtem5GaohTC1o9HTTFtK7_)  
 
-
+## Books
+[Deep Learning](http://www.deeplearningbook.org) Ian Goodfellow, Yoshua Bengio, Aaron Courville
+  
+  
 # Python 
 **Курс Юрия Кашницкого в ВШЭ** 
 [Курс языка Python и базовых алгоритмов и структур данных](https://github.com/yorko/python_intro)
