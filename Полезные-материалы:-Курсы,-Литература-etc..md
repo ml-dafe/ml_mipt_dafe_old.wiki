@@ -1,7 +1,8 @@
 # Машинное обучение
 ## Курсы
-**Machine learning course at MIPT**  
-[Репозиторий](https://github.com/ml-mipt)  
+**Machine learning course at MIPT | Машинное обучение ФИВТ МФТИ**  
+- [Материалы](https://github.com/ml-mipt)
+- [Видеолекции](https://www.youtube.com/playlist?list=PL4_hYwCyhAvasRqzz4w562ce0esEwS0Mt)
 
 **Открытый курс по машинному обучению**  
 [mlcourse.ai](https://mlcourse.ai) by [Юрий Кашницкий](https://github.com/Yorko)  
